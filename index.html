@@ -1,15 +1,62 @@
 ---
-bg: "rails.jpg"
-layout: default
-crawlertitle: "瓦尔登湖畔"
-title: "瓦尔登湖畔"
-summary: ""
-date:   2015-06-28 23:09:47 +0700
+title: 瓦尔登湖畔
 ---
-
-{% for post in site.posts limit: 100 %}
-  <article class="index-page">
-    <h2><a href="{{ post.url }}">{{ post.title }}</a></h2>
-    {{ post.excerpt }}
-  </article>
-{% endfor %}
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>程剑豪 · 瓦尔登湖畔</title>
+  <meta name="description" content="程剑豪的个人主页，分享开发工具、AI 编程实践和 Android 开发笔记。">
+  <link rel="stylesheet" href="/assets/css/home.css">
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="瓦尔登湖畔">
+</head>
+<body>
+<header>
+  <a class="brand" href="/">瓦尔登湖畔</a>
+  <nav aria-label="主导航"><a href="#work">项目</a><a href="#notes">文章</a><a href="https://github.com/hewking">GitHub ↗</a></nav>
+</header>
+<main>
+  <section class="intro">
+    <div>
+      <small>HEWKING / FULL-STACK DEVELOPER</small>
+      <h1>你好，我是程剑豪<span>。</span></h1>
+      <p>我从 Android 开发起步，现在做全栈开发。我喜欢给自己写工具，在终端里读英文，也让 AI 帮忙审查代码。</p>
+    </div>
+  </section>
+  <section id="work">
+    <div class="heading"><h2>精选项目</h2><a href="https://github.com/hewking?tab=repositories">全部仓库 ↗</a></div>
+    <div class="projects">
+      <a href="https://github.com/hewking/language-companion">
+        <small>01 / PYTHON</small>
+        <h3>Language Companion</h3>
+        <p>在终端中翻译长文，对照阅读原文与译文，把想复习的表达存为本地卡片。</p>
+      </a>
+      <a href="https://github.com/hewking/AIPlayground">
+        <small>02 / GITLAB</small>
+        <h3>AI Code Review</h3>
+        <p>通过 GitLab CI 或 Webhook 触发审查，按文件类型分析代码改动。</p>
+      </a>
+      <a href="https://github.com/hewking/HaloImageProgressView">
+        <small>03 / ANDROID</small>
+        <h3>HaloImageProgressView</h3>
+        <p>一个早期的自定义控件，用圆形扩散动画在图片上显示发送进度。</p>
+      </a>
+    </div>
+  </section>
+  <section id="notes">
+    <div class="heading"><h2>写作选读</h2><a href="https://github.com/hewking/blog/issues">更多笔记 ↗</a></div>
+    <a class="row" href="https://github.com/hewking/blog/issues/75">基于 Cursor + OpenSpec 的开发工作流</a>
+    <a class="row" href="https://github.com/hewking/blog/issues/77">English Learn Guide</a>
+    <a class="row" href="https://github.com/hewking/blog/issues/71">Workflow Automation Guide</a>
+    <details>
+      <summary>早期文章 · {{ site.posts | size }} 篇</summary>
+      {% for post in site.posts %}
+      <a class="row" href="{{ post.url | escape }}"><time>{{ post.date | date: "%Y.%m" }}</time>{{ post.title | escape }}</a>
+      {% endfor %}
+    </details>
+  </section>
+</main>
+<footer><span>© {{ site.time | date: "%Y" }} 程剑豪</span><a href="/feed.xml">RSS ↗</a></footer>
+</body>
+</html>

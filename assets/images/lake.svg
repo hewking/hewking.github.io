@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 360">
+  <defs>
+    <linearGradient id="mist">
+      <stop offset=".47" stop-color="#e8eee4"/>
+      <stop offset=".63" stop-color="#e8eee4" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#c7ddd0"/><stop offset="1" stop-color="#72a79d"/>
+    </linearGradient>
+    <path id="pine" d="M0 0l-5 17 3-1-6 13 4-1-7 14 9-2v6h4v-6l9 2-7-14 4 1-6-13 3 1z"/>
+    <g id="grove">
+      <use href="#pine" transform="translate(0 15) scale(.8)"/>
+      <use href="#pine" x="14"/>
+      <use href="#pine" transform="translate(26 19) scale(.7)"/>
+      <use href="#pine" x="39" y="9"/>
+      <use href="#pine" transform="translate(54 -9) scale(1.4)"/>
+      <use href="#pine" x="68" y="5"/>
+    </g>
+  </defs>
+  <circle cx="866" cy="110" r="51" fill="#f49a67"/>
+  <path fill="#c3d6c9" d="M380 220L605 118 654 140 772 76 849 132 903 150 1010 83 1100 119V248H380Z"/>
+  <path fill="#93b8a9" d="M480 181L590 146 663 181 733 155 815 192 956 136 983 140 1100 88V252H480Z"/>
+  <path fill="#548c83" d="M390 223L590 169 699 196 755 193 822 219 939 188 1100 160V251H390Z"/>
+  <path fill="url(#water)" d="M350 235H1100V360H350Z"/>
+  <g fill="#336e67">
+    <use href="#grove" transform="translate(600 190) scale(.85)"/>
+    <use href="#grove" transform="translate(663 211) scale(.53)"/>
+    <path d="M400 187L654 223 776 241H400Z"/>
+  </g>
+  <path d="M811 249h84m-54 8h67m-89 8h57m-26 10h40m-60 12h30m-2 15h18" stroke="#ffdfae" stroke-width="3" stroke-linecap="round"/>
+  <path d="M680 257h103m-120 18h64m42 17h50m-183 25h167m-67 15h88m78-64h87" stroke="#dce9d7" stroke-width="2"/>
+  <g fill="#174d4b">
+    <path d="M881 260L1019 207 1100 192V260Z"/>
+    <use href="#grove" transform="translate(927 218) scale(.56)"/>
+    <use href="#grove" transform="translate(972 170) scale(1.15)"/>
+    <use href="#grove" transform="translate(1050 111) scale(2)"/>
+  </g>
+  <path fill="#103a3a" d="M751 301h57l-10 7h-34zM780 300v-38l-23 36zM784 300v-28l13 26z"/>
+  <path d="M681 80q9-1 13 6 4-8 14-10m13-20q6 0 9 5 3-6 10-7" fill="none" stroke="#295d57" stroke-width="2.5"/>
+  <path fill="url(#mist)" d="M0 0H1100V360H0Z"/>
+</svg>
